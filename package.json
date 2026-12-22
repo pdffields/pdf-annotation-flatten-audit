@@ -1,0 +1,26 @@
+{
+  "name": "pdf-annotation-flatten-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to detect interactive PDF annotations, sticky notes, editable AcroForm widgets, JavaScript actions, and optional layers before flattening a PDF.",
+  "main": "index.js",
+  "bin": {
+    "pdf-annotation-flatten-audit": "./index.js"
+  },
+  "scripts": {
+    "test": "node --test index.test.js"
+  },
+  "keywords": [
+    "flatten-pdf",
+    "pdf-annotations",
+    "acroform",
+    "pdf-audit",
+    "cli",
+    "zero-dependency"
+  ],
+  "author": "PDFFields",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/flatten-pdf",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
